@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arnav ❤️ Anuu</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#050505;color:white;font-family:system-ui,sans-serif;overflow-x:hidden}
+.hero{height:100vh;background:url('cover.jpg') center/cover no-repeat;position:relative;display:flex;justify-content:center;align-items:center;text-align:center}
+.hero:before{content:'';position:absolute;inset:0;background:rgba(0,0,0,.65);backdrop-filter:blur(3px)}
+.content{position:relative;z-index:2;padding:20px}
+h1{font-size:4rem}
+.type{font-size:1.3rem;margin-top:15px;opacity:.9}
+.section{padding:80px 20px;text-align:center}
+.slide{width:min(90vw,800px);border-radius:24px;margin:20px auto;display:block;box-shadow:0 0 30px rgba(255,255,255,.15)}
+.card{max-width:850px;margin:auto;background:rgba(255,255,255,.08);padding:30px;border-radius:24px;backdrop-filter:blur(10px)}
+button{padding:14px 28px;border:none;border-radius:999px;cursor:pointer}
+#secret{display:none;margin-top:20px}
+.star{position:fixed;color:white;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh)}}
+</style>
+</head>
+<body>
+<audio controls autoplay loop style="position:fixed;right:10px;top:10px;z-index:99">
+<source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<section class="hero">
+<div class="content">
+<h1>Arnav ❤️ Anuu</h1>
+<div class="type">Some people enter our lives unexpectedly... and change everything.</div>
+</div>
+</section>
+
+<section class="section">
+<h2>📸 Our Story</h2>
+<img class="slide" src="memory1.jpg">
+<img class="slide" src="memory2.jpg">
+<img class="slide" src="memory3.jpg">
+</section>
+
+<section class="section">
+<div class="card">
+<h2>🌾 The Farm Memory</h2>
+<p style="margin-top:15px">Among all our memories, the farm will always have a special place in my heart.</p>
+</div>
+</section>
+
+<section class="section">
+<div class="card">
+<h2>💌 Dear Anuu</h2>
+<p style="margin-top:15px;line-height:1.8">
+We met unexpectedly, but I can't imagine my life without you.<br><br>
+Thank you for every smile, every laugh, every memory, and every moment we've shared.<br><br>
+I'm grateful to have you babe 🫂🤍🧿<br><br>
+❤️ Arnav
+</p>
+<button onclick="document.getElementById('secret').style.display='block'">Open My Heart</button>
+<div id="secret">Forever Us ❤️</div>
+</div>
+</section>
+
+<script>
+for(let i=0;i<60;i++){
+ let s=document.createElement('div');
+ s.className='star';
+ s.innerHTML='✨';
+ s.style.left=Math.random()*100+'vw';
+ s.style.top='-20px';
+ s.style.animationDuration=(Math.random()*8+5)+'s';
+ document.body.appendChild(s);
+}
+</script>
+</body>
+</html>
